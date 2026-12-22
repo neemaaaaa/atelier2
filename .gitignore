@@ -1,0 +1,7 @@
+var/
+var_sauvegarde/
+__pycache__/
+*.pyc
+.venv/
+.env
+rapport_avant.txt
